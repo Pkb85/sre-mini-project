@@ -5,6 +5,7 @@ on:
     branches:
       - master
       - main
+      - feature-monitoring
 
 jobs:
   build:
